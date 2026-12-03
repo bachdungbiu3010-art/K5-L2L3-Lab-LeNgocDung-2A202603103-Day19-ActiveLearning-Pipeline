@@ -37,4 +37,4 @@
 
 - **Giới hạn của bộ test:** 30 ảnh từ ba đoạn ghi là mẫu nhỏ, có tương quan theo thời gian và chưa đại diện cho nhiều thời tiết, góc quay, địa điểm hoặc mật độ giao thông. Phân bố lớp lệch mạnh về `car`, nên mAP/AP50 có thể dao động vì vài ảnh. Tôi chỉ diễn giải kết quả trong phạm vi dữ liệu này, không xem chênh lệch nhỏ giữa 0,461 và 0,470 là bằng chứng chắc chắn model tổng quát tốt hơn hoặc kém hơn.
 - **Điểm dừng và kế hoạch nếu có thêm hai giờ:** tôi dừng sau round2 vì đã hoàn thành hai vòng bắt buộc; round3 là tự chọn. Nếu có thêm thời gian, tôi sẽ duyệt 15 ảnh trong `selections/round3.txt`, ưu tiên kiểm kỹ truck và pedestrian, train round3 với cùng cấu hình và đánh giá trên bộ test đã khóa. Tôi không dùng kết quả test để chọn lại cấu hình.
-- **Công cụ hỗ trợ:** AI được dùng để kiểm tra cấu trúc repo, phát hiện lỗi XML, gộp các bản XML do mở nhầm tab và tổng hợp số liệu từ output thật. Các quyết định sửa, xóa, thêm box và đánh dấu duyệt do học viên thực hiện.
+- **Công cụ hỗ trợ:** AI được dùng để kiểm tra cấu trúc repo, phát hiện lỗi XML. Các quyết định sửa, xóa, thêm box và đánh dấu duyệt do học viên thực hiện.
